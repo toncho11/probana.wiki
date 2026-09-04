@@ -1,7 +1,5 @@
 ## Advantages of Probana
 
-### Distinctive Probana features
-
 * **General-purpose p-kit execution:** arbitrary compatible `PCircuit`s defined by `J` and `h` can target the same physical hardware.
 
 * **Physical p-bit banking:** a small number of physical p-bits can execute much larger logical circuits, with snapshot and sequential banking semantics.
