@@ -16,7 +16,7 @@
 
 * **Modular scaling:** additional physical p-bit banks can increase real parallelism without changing the p-kit interface.
 
-* **Future correlation-component execution:** p-kit correlation components and correlation annealing could be executed locally and later mapped onto programmable physical coupling.
+* **Future extensibility:** firmware can be replaced and new features can be added once the system is in use, for example new annealing modes, correlation-component execution, alternative update semantics, or new p-kit primitives without changing the physical p-bit hardware.
 
 
 
